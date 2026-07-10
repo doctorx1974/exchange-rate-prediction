@@ -1,0 +1,16 @@
+# 원/달러 환율 예측 파이프라인 (Exchange_rate_prediction) 의존성
+# 설치:  pip install -r requirements.txt
+#   * torch는 환경(CPU/CUDA)에 맞는 휠을 https://pytorch.org 에서 설치 권장
+
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+torch>=2.1
+matplotlib>=3.7      # 결과 시각화 대시보드
+
+# FinBERT 실추론용 (미설치 시 코드가 자동으로 합성 감성으로 폴백)
+transformers>=4.40
+# 일부 FinBERT 체크포인트는 sentencepiece/safetensors가 필요할 수 있음
+sentencepiece>=0.1.99
+safetensors>=0.4
